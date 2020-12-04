@@ -1,5 +1,5 @@
 # Docu Samples
-## Main Items
+## Table of Contents
 [Table View](#Table-View)
 
 # Table View
