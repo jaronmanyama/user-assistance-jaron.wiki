@@ -1,6 +1,8 @@
 # Docu Samples
 ## Main Items
+[Table View](#Table-View)
 
+# Table View
 | Name | Type | Format
 --- | --- | --- 
 adminView | boolean | query
