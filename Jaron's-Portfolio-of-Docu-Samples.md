@@ -4,3 +4,5 @@
 | Name | Type | Format
 --- | --- | --- 
 adminView | boolean | query
+
+![Software Development Life Cycle](https://github.com/jaronmanyama/user-assistance-jaron/blob/main/sdlc.png)
